@@ -27,6 +27,19 @@ The project follows a systematic approach for data analysis, model training, and
 *   **Data Source**: [yfinance](https://pypi.org/project/yfinance/)
 *   **Preprocessing**: [Scikit-learn](https://scikit-learn.org/)
 
+## Preview 
+
+<img width="1889" height="867" alt="Image" src="https://github.com/user-attachments/assets/44d54c08-9f73-4ac9-85b5-109a74152099" />
+
+
+<img width="1787" height="866" alt="Image" src="https://github.com/user-attachments/assets/e38e68ac-6fb5-4808-8e90-61f91ac5d309" />
+
+
+<img width="1796" height="581" alt="Image" src="https://github.com/user-attachments/assets/210ad80a-54b1-40d8-83be-f0ae36d77229" />
+
+
+<img width="1761" height="610" alt="Image" src="https://github.com/user-attachments/assets/d9bf57ba-3dd8-4883-a3b5-e1c83270c5f9" />
+
 ## 🏃 How to Run the Code
 
 Follow these steps to set up and run the project locally:
