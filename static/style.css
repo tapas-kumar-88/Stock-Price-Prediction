@@ -1,0 +1,128 @@
+/* General Page Styling */
+body {
+    background: linear-gradient(135deg, #eef2f3, #d9e4f5);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c3e50;
+}
+
+/* Main Container */
+.container {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Page Heading */
+h1 {
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #1e3c72;
+}
+
+/* Form Styling */
+form {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+label {
+    font-weight: 600;
+}
+
+input.form-control {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+button.btn-primary {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    border: none;
+}
+
+button.btn-primary:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Chart Sections */
+.chart-container {
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 15px;
+    background: #fdfdfd;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.chart-container h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #34495e;
+}
+
+.chart-container img {
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background: #fff;
+}
+
+/* Table Styling */
+.table-responsive {
+    margin-top: 40px;
+    padding: 20px;
+    background: #fdfdfd;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table th {
+    background: #1e3c72;
+    color: #ffffff;
+    text-align: center;
+}
+
+.table td {
+    text-align: center;
+}
+
+/* Download Button */
+.download-link {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.download-link .btn-success {
+    padding: 12px 25px;
+    font-weight: 600;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    border: none;
+}
+
+.download-link .btn-success:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
